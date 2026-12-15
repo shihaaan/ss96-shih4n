@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kai Morgan #15. Sample driver page by SS96</title>
+<meta name="description" content="A sample one-page driver site built by SS96. The driver and results are made up to show what a page can do.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0A0D14">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sample driver page by SS96">
+<meta property="og:description" content="What a one-page driver site could look like. Built and photographed by SS96.">
+<meta property="og:image" content="https://sample.ss96.co.nz/photos/sample-s15.jpg">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2212%22%20fill%3D%22%230A0D14%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2244%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%20Narrow%2CArial%2Csans-serif%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20font-size%3D%2234%22%20fill%3D%22%235B8CFF%22%3E15%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0A0D14;--bg-2:#111622;--bg-3:#182033;--line:rgba(255,255,255,.12);--tx:#EEF1F7;--mut:#9AA3B5;--blue:#5B8CFF;--blue-2:#2F5BE0;--hot:#FFB020;--gut:clamp(1.1rem,4vw,3rem)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:110px;-webkit-text-size-adjust:100%}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:Inter,system-ui,sans-serif;font-size:clamp(.98rem,.95rem + .15vw,1.05rem);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+p{margin:0 0 1rem;max-width:60ch;text-wrap:pretty}
+.wrap{width:min(1180px,100% - var(--gut)*2);margin-inline:auto}
+.bc{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;font-weight:800;line-height:.9;letter-spacing:.005em;margin:0}
+.kick{font-family:"Barlow Condensed",sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.2em;font-size:.82rem;color:var(--blue);margin:0 0 .8rem;display:flex;align-items:center;gap:.6rem}
+.kick:before{content:"";width:22px;height:3px;background:var(--blue);transform:skewX(-20deg)}
+h2.bc{font-size:clamp(2.4rem,5.5vw,4.2rem);font-style:italic}
+
+/* sample ribbon */
+.ribbon{background:repeating-linear-gradient(-45deg,#E8E2D4 0 14px,#DED7C6 14px 28px);color:#14281D;font-size:.86rem;border-bottom:2px solid #14281D}
+.ribbon .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.4rem 1rem;padding-block:.55rem}
+.ribbon b{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.14em;background:#B5361F;color:#E8E2D4;padding:.1rem .5rem;margin-right:.5rem;font-weight:700}
+.ribbon a{font-weight:600;text-underline-offset:3px;text-decoration-color:#B5361F;text-decoration-thickness:2px;white-space:nowrap}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(10,13,20,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.75rem}
+.brand{display:flex;align-items:baseline;gap:.55rem;text-decoration:none;font-family:"Barlow Condensed",sans-serif;font-weight:800;text-transform:uppercase;font-size:1.5rem;font-style:italic;line-height:1}
+.brand span{color:var(--blue)}
+.nav ul{display:flex;gap:clamp(.9rem,2.2vw,2rem);list-style:none;margin:0;padding:0;font-size:.9rem;font-weight:500;color:var(--mut)}
+.nav ul a{text-decoration:none;white-space:nowrap}
+.nav ul a:hover{color:var(--tx)}
+.nav .cta{display:none}
+@media(max-width:720px){.nav ul li:not(:last-child){display:none}}
+
+/* hero */
+.hero{position:relative;min-height:min(88svh,820px);display:flex;align-items:flex-end;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 60%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,13,20,.15) 0%,rgba(10,13,20,0) 35%,rgba(10,13,20,.7) 72%,var(--bg) 100%),linear-gradient(90deg,rgba(10,13,20,.65) 0%,rgba(10,13,20,0) 60%)}
+.hero .wrap{position:relative;z-index:2;padding-block:clamp(6rem,14vw,10rem) clamp(2.2rem,5vw,3.5rem)}
+.num{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-style:italic;font-size:clamp(1.2rem,2vw,1.5rem);color:var(--bg);background:var(--blue);display:inline-block;padding:.05rem .7rem;transform:skewX(-10deg);margin-bottom:1rem}
+.hero h1{font-size:clamp(4.2rem,14vw,11rem);font-style:italic;letter-spacing:-.01em;line-height:.82}
+.hero h1 span{display:block;-webkit-text-stroke:2px var(--tx);color:transparent}
+.hero .lead{font-size:clamp(1.08rem,1rem + .5vw,1.32rem);max-width:38ch;margin:1.3rem 0 1.6rem;color:#D7DCE7}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-flex;align-items:center;gap:.55rem;min-height:50px;padding:0 1.4rem;font-family:"Barlow Condensed",sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:1rem;text-decoration:none;background:var(--blue);color:#06080D;border:2px solid var(--blue);transition:background .2s,color .2s}
+.btn:hover{background:var(--tx);border-color:var(--tx)}
+.btn.out{background:transparent;color:var(--tx);border-color:rgba(255,255,255,.45)}
+.btn.out:hover{border-color:var(--tx);background:rgba(255,255,255,.08)}
+.btn svg{width:14px;height:14px}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--line)}
+.stats div{padding:1.4rem 1.2rem 1.3rem 0}
+.stats div + div{padding-left:1.2rem;border-left:1px solid var(--line)}
+.stats dt{font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);margin-bottom:.3rem;font-weight:600}
+.stats dd{margin:0;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:clamp(1.35rem,2.4vw,1.85rem);line-height:1.05;text-transform:uppercase}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div:nth-child(3){padding-left:0;border-left:0}.stats div:nth-child(n+3){border-top:1px solid var(--line)}}
+
+section{padding-block:clamp(3.5rem,8vw,6.5rem)}
+.alt{background:var(--bg-2);border-block:1px solid var(--line)}
+
+/* car */
+.car{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.car figure{margin:0;position:relative}
+.car figure img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px}
+.car figure:after{content:"";position:absolute;left:-12px;bottom:-12px;width:46%;height:46%;border-left:3px solid var(--blue);border-bottom:3px solid var(--blue);z-index:-1}
+.car figcaption{font-size:.82rem;color:var(--mut);margin-top:.8rem}
+.spec{list-style:none;margin:1.6rem 0 0;padding:0;border-top:1px solid var(--line)}
+.spec li{display:grid;grid-template-columns:9rem 1fr;gap:1rem;padding:.8rem 0;border-bottom:1px solid var(--line)}
+.spec span{font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);font-weight:600;padding-top:.2rem}
+@media(max-width:860px){.car{grid-template-columns:1fr}.car figure{max-width:460px}}
+@media(max-width:420px){.spec li{grid-template-columns:1fr;gap:.1rem}}
+
+/* season */
+.season-hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1rem 2rem}
+.season-hd p{margin:0;color:var(--mut);max-width:40ch}
+.results{margin-top:clamp(1.8rem,3vw,2.6rem);display:grid;gap:.6rem}
+.res{display:grid;grid-template-columns:4.5rem minmax(0,1.2fr) minmax(0,1fr) 7rem;align-items:center;gap:1rem;background:var(--bg-3);border:1px solid var(--line);border-radius:6px;padding:1rem 1.2rem}
+.res .rd{font-family:"Barlow Condensed",sans-serif;font-weight:700;letter-spacing:.12em;color:var(--mut);text-transform:uppercase;font-size:.9rem}
+.res b{font-weight:600}
+.res .cls{color:var(--mut);font-size:.92rem}
+.res .pos{justify-self:end;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-style:italic;font-size:1.6rem;line-height:1;text-transform:uppercase}
+.res.pod .pos{color:var(--hot)}
+.res.next{background:transparent;border-style:dashed}
+.res.next .pos{font-size:1rem;color:var(--blue);letter-spacing:.1em}
+@media(max-width:640px){.res{grid-template-columns:auto 1fr;row-gap:.2rem}.res .cls{grid-column:2}.res .pos{grid-column:2;justify-self:start;font-size:1.3rem}.res .rd{grid-row:span 3;align-self:start;padding-top:.15rem}}
+
+/* partners */
+.part{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(2rem,5vw,4.5rem);align-items:start}
+.gets{list-style:none;margin:1.4rem 0 0;padding:0;display:grid;gap:.75rem}
+.gets li{display:flex;gap:.8rem;align-items:baseline}
+.gets li:before{content:"";flex:none;width:10px;height:10px;background:var(--blue);transform:skewX(-15deg)}
+.logos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem}
+.logo{aspect-ratio:3/2;display:grid;place-items:center;border:1px solid var(--line);border-radius:6px;background:var(--bg-3);font-family:"Barlow Condensed",sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:.95rem;color:var(--mut);text-align:center;padding:.5rem}
+.logo.main{grid-column:span 3;aspect-ratio:auto;padding:1.6rem;font-size:1.25rem;color:var(--tx);background:linear-gradient(120deg,var(--bg-3),#1E2A47)}
+.logo.open{border-style:dashed;color:var(--blue)}
+.kit{margin-top:clamp(2.5rem,5vw,3.5rem);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.2rem 2rem;padding:clamp(1.3rem,3vw,2rem);border-radius:8px;background:var(--blue);color:#06080D}
+.kit h3{font-size:clamp(1.8rem,3.4vw,2.6rem);font-style:italic}
+.kit p{margin:.4rem 0 0;max-width:46ch;color:#0C1430}
+.kit .btn{background:#06080D;color:var(--tx);border-color:#06080D}
+.kit .btn:hover{background:var(--tx);color:#06080D;border-color:var(--tx)}
+@media(max-width:860px){.part{grid-template-columns:1fr}}
+@media(max-width:480px){.logos{grid-template-columns:repeat(2,minmax(0,1fr))}.logo.main{grid-column:span 2}}
+
+/* contact */
+.contact{text-align:center}
+.contact h2{font-size:clamp(3rem,9vw,7rem)}
+.contact p{margin-inline:auto;color:var(--mut)}
+.contact .mail{display:inline-block;margin:1.2rem 0 1.6rem;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:clamp(1.5rem,4vw,2.4rem);border-bottom:3px solid var(--blue);overflow-wrap:anywhere}
+.contact .btns{justify-content:center}
+
+footer{border-top:1px solid var(--line);padding-block:1.6rem 2rem;font-size:.88rem;color:var(--mut)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem 2rem}
+footer a{color:var(--tx);text-underline-offset:3px;text-decoration-color:var(--blue)}
+
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.kit :focus-visible{outline-color:#06080D}
+</style>
+</head>
+<body>
+
+<div class="ribbon"><div class="wrap">
+  <span><b>Sample</b>This page shows what SS96 can build for a driver. The driver and results are made up. The photos are real.</span>
+  <a href="https://www.ss96.co.nz/#sites">Back to SS96</a>
+</div></div>
+
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#top">Kai Morgan <span>#15</span></a>
+  <ul>
+    <li><a href="#car">The car</a></li>
+    <li><a href="#season">Season</a></li>
+    <li><a href="#partners">Partners</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</div></header>
+
+<main>
+<section class="hero" id="top" style="padding:0">
+  <img src="photos/sample-s15.jpg" srcset="photos/sample-s15-s.jpg 800w, photos/sample-s15.jpg 1920w" sizes="100vw" width="1920" height="1280" fetchpriority="high" alt="A blue Nissan Silvia S15 in the pits beside a team tent under a grey sky">
+  <div class="wrap">
+    <span class="num">#15. Pro-Am Drift</span>
+    <h1 class="bc">Kai<span>Morgan</span></h1>
+    <p class="lead">Sideways since 2019. Waikato born, Hampton Downs raised, and chasing a Pro licence by the end of the season.</p>
+    <div class="btns">
+      <a class="btn" href="#partners">Partner with us</a>
+      <a class="btn out" href="#season">See the season <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6h8M6.5 2.5 10 6 6.5 9.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <dl class="stats">
+    <div><dt>Car</dt><dd>Nissan Silvia S15</dd></div>
+    <div><dt>Series</dt><dd>Pro-Am Drift</dd></div>
+    <div><dt>Best finish</dt><dd>2nd, Round 2</dd></div>
+    <div><dt>Base</dt><dd>Hamilton, NZ</dd></div>
+  </dl>
+</div>
+
+<section id="car">
+  <div class="wrap car">
+    <figure>
+      <img src="photos/sample-detail.jpg" width="480" height="600" loading="lazy" decoding="async" alt="Close up of the S15's front corner, headlight and black wheel">
+      <figcaption>Photographed by SS96 MEDIA.</figcaption>
+    </figure>
+    <div>
+      <p class="kick">The car</p>
+      <h2 class="bc">Built in a home garage. Driven like it's borrowed.</h2>
+      <p style="margin-top:1.3rem">Bought as a rolling shell in 2019 and built one pay cheque at a time. Every bolt has been through Kai's hands, and most of them twice.</p>
+      <ul class="spec">
+        <li><span>Engine</span>SR20DET, single turbo</li>
+        <li><span>Gearbox</span>Six speed sequential</li>
+        <li><span>Suspension</span>Coilovers, custom steering angle kit</li>
+        <li><span>Wheels</span>18 inch, black, as many sets as the budget allows</li>
+        <li><span>Livery</span>Factory blue. Waiting for the right partner.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="season">
+  <div class="wrap">
+    <div class="season-hd">
+      <div>
+        <p class="kick">Season 26/27</p>
+        <h2 class="bc">Results so far.</h2>
+      </div>
+      <p>Four rounds, two podiums, and one very expensive wall. Updated after every round.</p>
+    </div>
+    <div class="results">
+      <div class="res"><span class="rd">Rd 1</span><b>Hampton Downs</b><span class="cls">Pro-Am, qualified 6th</span><span class="pos">Top 8</span></div>
+      <div class="res pod"><span class="rd">Rd 2</span><b>Taupō</b><span class="cls">Pro-Am, qualified 3rd</span><span class="pos">2nd</span></div>
+      <div class="res"><span class="rd">Rd 3</span><b>Manfeild</b><span class="cls">Pro-Am, mechanical DNF</span><span class="pos">DNF</span></div>
+      <div class="res pod"><span class="rd">Rd 4</span><b>Pukekohe</b><span class="cls">Pro-Am, qualified 2nd</span><span class="pos">3rd</span></div>
+      <div class="res next"><span class="rd">Rd 5</span><b>Hampton Downs</b><span class="cls">Season finale</span><span class="pos">Next up</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="partners">
+  <div class="wrap part">
+    <div>
+      <p class="kick">Partners</p>
+      <h2 class="bc">Put your name on the door.</h2>
+      <p style="margin-top:1.3rem">Grassroots motorsport gets seen up close, by people who actually buy parts, tyres and coffee. Here's what a partner gets this season.</p>
+      <ul class="gets">
+        <li>Logo on the car, the trailer and this page</li>
+        <li>Photo and video content to use on your own channels</li>
+        <li>A pit pass day for you and your team</li>
+        <li>A mention every time we post a result</li>
+      </ul>
+    </div>
+    <div class="logos" aria-label="Partner logos">
+      <div class="logo main">Naming partner. Your logo here</div>
+      <div class="logo">Partner</div>
+      <div class="logo">Partner</div>
+      <div class="logo">Partner</div>
+      <div class="logo">Supporter</div>
+      <div class="logo">Supporter</div>
+      <div class="logo open">This spot is open</div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="kit">
+      <div>
+        <h3 class="bc">Media kit 26/27</h3>
+        <p>Two pages: audience, results, partner packages and prices. The thing to forward to your marketing team.</p>
+      </div>
+      <a class="btn" href="#contact" title="On a real page this downloads the PDF">Download the PDF</a>
+    </div>
+  </div>
+</section>
+
+<section class="alt contact" id="contact">
+  <div class="wrap">
+    <p class="kick" style="justify-content:center">Contact</p>
+    <h2 class="bc">Let's talk.</h2>
+    <p>Partnership enquiries, media requests, or just come say hi in the pits.</p>
+    <span class="mail">hello@yourname.co.nz</span>
+    <div class="btns">
+      <a class="btn" href="https://www.ss96.co.nz/#sites">Want a page like this?</a>
+      <a class="btn out" href="https://www.ss96.co.nz/">Back to SS96</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <span>Kai Morgan #15. A sample page.</span>
+  <span>Site and photos by <a href="https://www.ss96.co.nz/">SS96</a></span>
+</div></footer>
+</body>
+</html>
