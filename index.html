@@ -6,16 +6,16 @@
 <title>SHIH4N. 2012 Toyota GT86. Shot and built by SS96</title>
 <meta name="claude:search" content="A personal one-page car website for a red 2012 Toyota GT86 kept stock under the bonnet, with a short owner story, a cinematic sunset hero photo, a portrait, a build sheet, a club section and a call to action for a car website service. Warm near-black, paper white and Toyota red with tall condensed type, like a car magazine feature or build thread.">
 <meta name="description" content="Shihan's 2012 Toyota GT86, stock and simple and driven for the love of it. Photographed and built by SS96.">
-<meta name="theme-color" content="#141012">
+<meta name="theme-color" content="#0B0A0A">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2212%22%20fill%3D%22%23D91E2A%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2245%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%20Black%2CArial%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2230%22%20fill%3D%22%23fff%22%3E86%3C%2Ftext%3E%3C%2Fsvg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--ink:#141012;--ink-2:#1E191B;--paper:#F5F1EC;--red:#D91E2A;--red-2:#B3141F;--mut:#6E6866;--line:rgba(20,16,18,.14);--gut:clamp(1rem,4vw,3rem)}
+:root{color-scheme:dark;--ink:#0B0A0A;--ink-2:#151213;--paper:#F5F1EC;--red:#E0202B;--red-2:#B3141F;--red-deep:#7E0B12;--mut:#A79F9E;--soft:#DDD5D4;--line:rgba(255,255,255,.14);--gut:clamp(1rem,4vw,3rem)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--ink);font:16.5px/1.65 "Instrument Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+body{margin:0;background:var(--ink);color:#fff;font:16.5px/1.65 "Instrument Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
 p{margin:0 0 1rem;max-width:62ch;text-wrap:pretty}
@@ -25,14 +25,24 @@ h2.t{font-size:clamp(2.8rem,7vw,5.4rem)}
 .jp{font-family:"Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif;font-weight:900}
 .kick{display:flex;align-items:center;gap:.6rem;font-weight:600;font-size:.92rem;color:var(--red);margin:0 0 1rem}
 .kick:before{content:"";width:28px;height:3px;background:var(--red)}
+.kick .jp{font-weight:700;font-size:.85em;opacity:.7;letter-spacing:.1em}
 section{padding-block:clamp(4rem,9vw,7.5rem)}
-.dark{background:var(--ink);color:#F5F1EC}
+.dark{background:var(--ink);color:#fff}
 .btns{display:flex;flex-wrap:wrap;gap:.75rem}
 .btn{display:inline-flex;align-items:center;gap:.6rem;min-height:52px;padding:0 1.5rem;font-family:"Big Shoulders Display",sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:1.15rem;text-decoration:none;background:var(--red);color:#fff;border:2px solid var(--red);transition:background .2s,color .2s,border-color .2s}
 .btn:hover{background:#fff;color:var(--ink);border-color:#fff}
 .btn.out{background:transparent;color:inherit;border-color:currentColor}
 .btn.out:hover{background:#fff;color:var(--ink);border-color:#fff}
 .btn svg{width:14px;height:14px}
+@media(max-width:640px){.btns{flex-direction:column}.btn{width:100%;justify-content:center}}
+.card{margin:0;background:var(--ink)}
+.pic{position:relative;overflow:hidden}
+.pic img{display:block;width:100%}
+.pic:after{content:"";position:absolute;left:0;right:0;bottom:0;height:26%;background:linear-gradient(180deg,rgba(11,10,10,0) 0%,rgba(11,10,10,.55) 55%,var(--ink) 100%);pointer-events:none}
+.plate{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.4rem 1rem;padding:.75rem .95rem .85rem;margin:0}
+.plate b{display:flex;align-items:center;gap:.55rem;font-family:"Big Shoulders Display",sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:1rem;line-height:1;color:#fff}
+.plate b:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--red);flex:none}
+.plate span{font-size:.74rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
 :focus-visible{outline:3px solid var(--red);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -75,44 +85,51 @@ section{padding-block:clamp(4rem,9vw,7.5rem)}
 
 <main>
 <style>
-.hero{position:relative;background:var(--ink);color:#fff;display:flex;align-items:flex-end;overflow:hidden;padding:0;height:calc(100svh - 104px);min-height:50vw;max-height:66.6vw}
-.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%}
-.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,16,18,0) 0%,rgba(20,16,18,0) 55%,rgba(20,16,18,.7) 78%,var(--ink) 100%)}
-.hero .wrap{position:relative;z-index:2;padding-block:0 clamp(1.6rem,3.5vw,3rem);display:grid;grid-template-columns:auto minmax(0,1fr);align-items:end;gap:1.2rem 3rem}
-.tag{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .8rem;font-weight:600;font-size:.95rem;margin:0 0 .8rem}
-.tag span{white-space:nowrap;background:var(--red);padding:.3rem .65rem .25rem;font-family:"Big Shoulders Display",sans-serif;font-weight:800;text-transform:uppercase;font-size:1rem;letter-spacing:.06em;line-height:1}
-.hero h1{font-size:clamp(4.5rem,11vw,12rem);line-height:.8;letter-spacing:.01em}
+.hero{background:var(--ink);color:#fff;padding:clamp(1.2rem,2.5vw,2rem) 0 clamp(2rem,4vw,3rem)}
+.hero .wrap{width:min(1240px,100% - var(--gut)*2,max(760px,(100svh - 104px - 370px) * 2))}
+.hero .pic img{width:100%;aspect-ratio:2/1;object-fit:cover;object-position:50% 62%}
+.yume{position:absolute;z-index:1;top:0;right:clamp(.8rem,2vw,1.6rem);background:var(--red);color:#fff;writing-mode:vertical-rl;font-size:clamp(1rem,1.6vw,1.45rem);letter-spacing:.18em;padding:.9rem .45rem 1rem;line-height:1}
+.chip{position:absolute;left:0;top:0;display:flex;align-items:center;gap:.5rem;background:var(--ink);color:#fff;padding:.45rem .8rem;font-family:"Big Shoulders Display",sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:.82rem;line-height:1}
+.chip:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--red)}
+.hrow{position:relative;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1.2rem 2.5rem;margin-top:clamp(1.4rem,2.6vw,2.2rem)}
+.hero h1{font-size:clamp(5rem,8.5vw,10rem);line-height:.8;letter-spacing:.005em}
 .hero h1 b{color:var(--red);font-weight:inherit}
-.hero .side{justify-self:end;max-width:26rem}
+.tag{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .8rem;font-weight:600;font-size:.95rem;margin:1rem 0 0}
+.tag span{white-space:nowrap;background:var(--red);padding:.3rem .65rem .25rem;font-family:"Big Shoulders Display",sans-serif;font-weight:800;text-transform:uppercase;font-size:1rem;letter-spacing:.06em;line-height:1}
+.hero .side{flex:none;align-self:flex-end}
+.hero .side .btns{flex-wrap:nowrap}
 .hero .lead{font-size:clamp(1.05rem,1rem + .4vw,1.3rem);margin:0 0 1.3rem;color:#ECE6E2}
-@media(min-aspect-ratio:2/1) and (min-width:1400px){.hero{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto;align-items:stretch;height:calc(100svh - 104px);min-height:520px;max-height:none}.hero>img{position:relative;inset:auto;grid-column:2;grid-row:1;height:max(520px,calc(100svh - 104px));width:calc(max(520px,calc(100svh - 104px)) * 1.5);max-width:none;object-position:50% 60%}.hero:after{display:none}.hero .wrap{grid-column:1;grid-row:1;display:block;width:auto;max-width:100%;margin:0;align-self:center;justify-self:center;padding:2rem clamp(2rem,3vw,4rem)}.hero h1{font-size:clamp(5rem,6vw,11rem)}.hero .side{max-width:30rem;margin-top:1.8rem}.hero .lead{margin-top:0}}
-@media(max-width:640px),(max-aspect-ratio:4/3){.hero{display:block;height:auto;max-height:none;min-height:0}.hero>img{position:relative;width:100%;height:auto;aspect-ratio:4/3;max-height:64svh;object-position:50% 70%}.hero:after{inset:0 0 auto;height:auto;aspect-ratio:4/3;max-height:64svh;width:100%;background:linear-gradient(180deg,rgba(20,16,18,0) 62%,var(--ink) 100%)}.hero .wrap{grid-template-columns:1fr;margin-top:-2.4rem;padding-block:0 2.6rem}.hero h1{font-size:clamp(5rem,22vw,9rem)}.hero .side{justify-self:start}.hero .lead{margin-top:.6rem}}
+@media(max-width:760px){.hero .wrap{width:min(100% - var(--gut)*2,1240px)}.hero .pic img{aspect-ratio:4/3;object-position:50% 70%}.hero h1{font-size:clamp(4.6rem,24vw,8rem)}.hero .side{flex:1 1 100%}.hero .side .btns{flex-wrap:wrap}}
 </style>
 <section class="hero" id="top">
-  <img src="photos/sunset-2000.jpg" srcset="photos/sunset-1000.jpg 1000w, photos/sunset-2000.jpg 2000w" sizes="100vw" width="2000" height="1333" fetchpriority="high" alt="Shihan's red Toyota GT86 in profile on a wet track at sunset, with a black GT wing and gunmetal wheels">
   <div class="wrap">
-    <div>
-      <p class="tag"><span>2012 Toyota GT86</span>Hamilton, New Zealand</p>
-      <h1 class="t">Shih<b>4</b>n</h1>
-    </div>
-    <div class="side">
-      <p class="lead">Stock and simple. Driven for the love of it.</p>
-      <div class="btns">
-        <a class="btn" href="#story">Read the story <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 2v8M2.5 6.5 6 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
-        <a class="btn out" href="#yours">Get a page like this</a>
+    <figure class="card">
+      <div class="pic"><img src="photos/sunset-2000.jpg" srcset="photos/sunset-1000.jpg 1000w, photos/sunset-2000.jpg 2000w" sizes="(max-width:1300px) 94vw, 1240px" width="2000" height="1333" fetchpriority="high" alt="Shihan's red Toyota GT86 in profile on a wet track at sunset, with a black GT wing and gunmetal wheels"><span class="yume jp" lang="ja" title="The car of my dreams">夢の一台</span></div>
+      <figcaption class="plate"><b>Sunset. Trackside</b><span>Shot by SS96 MEDIA</span></figcaption>
+    </figure>
+    <div class="hrow">
+      <div>
+        <h1 class="t">Shih<b>4</b>n</h1>
+        <p class="tag"><span>2012 Toyota GT86</span>Hamilton, New Zealand</p>
+      </div>
+      <div class="side">
+        <div class="btns">
+          <a class="btn" href="#story">Read the story <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 2v8M2.5 6.5 6 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+          <a class="btn out" href="#yours">Get a page like this</a>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
 <style>
-.strip{background:var(--ink);color:#fff}
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:0;border-top:1px solid rgba(255,255,255,.12)}
+.strip{background:var(--red);color:#fff}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:0}
 .stats div{padding:1.4rem 1.2rem 1.6rem 0}
-.stats div+div{padding-left:1.2rem;border-left:1px solid rgba(255,255,255,.12)}
-.stats dt{font-size:.82rem;color:#A39C99;margin-bottom:.3rem}
+.stats div+div{padding-left:1.2rem;border-left:1px solid rgba(255,255,255,.3)}
+.stats dt{font-size:.82rem;color:rgba(255,255,255,.78);margin-bottom:.3rem}
 .stats dd{margin:0;font-family:"Big Shoulders Display",sans-serif;font-weight:800;font-size:clamp(1.4rem,2.6vw,2rem);line-height:1;text-transform:uppercase}
-@media(max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div:nth-child(3){padding-left:0;border-left:0}.stats div:nth-child(n+3){border-top:1px solid rgba(255,255,255,.12)}}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div:nth-child(3){padding-left:0;border-left:0}.stats div:nth-child(n+3){border-top:1px solid rgba(255,255,255,.3)}}
 </style>
 <div class="strip"><div class="wrap">
   <dl class="stats">
@@ -124,26 +141,22 @@ section{padding-block:clamp(4rem,9vw,7.5rem)}
 </div></div>
 
 <style>
+#story{background:var(--ink-2)}
 .story{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(2rem,6vw,5.5rem);align-items:center}
-.story figure{margin:0}
-.story .ph{position:relative}
-.story figure img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 60%}
-.story .ph:after{content:"";position:absolute;left:-14px;bottom:-14px;width:45%;height:35%;border-left:6px solid var(--red);border-bottom:6px solid var(--red);pointer-events:none}
-.story .ph:before{content:"";position:absolute;right:-14px;top:-14px;width:45%;height:35%;border-right:6px solid var(--ink);border-top:6px solid var(--ink);pointer-events:none;z-index:1}
-.story figcaption{font-size:.84rem;color:var(--mut);margin-top:1.1rem}
+.story .pic img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 60%}
 .story h2{margin-bottom:1.4rem}
-.story .big{font-size:clamp(1.15rem,1rem + .5vw,1.35rem);line-height:1.5;color:var(--ink)}
-.story p{color:#3D3735}
-@media(max-width:860px){.story{grid-template-columns:1fr}.story figure{max-width:460px}.story .ph:after{left:-8px;bottom:-8px;border-width:4px}.story .ph:before{right:-8px;top:-8px;border-width:4px}}
+.story .big{font-size:clamp(1.15rem,1rem + .5vw,1.35rem);line-height:1.5;color:#fff}
+.story p{color:var(--soft)}
+@media(max-width:860px){.story{grid-template-columns:1fr}.story .card{max-width:460px}}
 </style>
 <section id="story">
   <div class="wrap story">
-    <figure>
-      <div class="ph"><img src="photos/me-1200.jpg" srcset="photos/me-700.jpg 700w, photos/me-1200.jpg 1200w" sizes="(max-width:860px) 92vw, 42vw" width="1200" height="1500" loading="lazy" decoding="async" alt="Shihan sitting on the tarmac in front of his red GT86, wearing a Track Monkeys hoodie and a blue cap"></div>
-      <figcaption>That's me. Hampton Downs, with the 86 behind me.</figcaption>
+    <figure class="card">
+      <div class="pic"><img src="photos/me-1200.jpg" srcset="photos/me-700.jpg 700w, photos/me-1200.jpg 1200w" sizes="(max-width:860px) 92vw, 42vw" width="1200" height="1500" loading="lazy" decoding="async" alt="Shihan sitting on the tarmac in front of his red GT86, wearing a Track Monkeys hoodie and a blue cap"></div>
+      <figcaption class="plate"><b>That's me. Hampton Downs</b><span>Shot by SS96 MEDIA</span></figcaption>
     </figure>
     <div>
-      <p class="kick">The story</p>
+      <p class="kick">The story <span class="jp" lang="ja">物語</span></p>
       <h2 class="t">Years of talk. One drive home.</h2>
       <p class="big">Ages ago, my mate Yomal, my brother and I used to talk about this car. The 86 was always the one I wanted in the collection.</p>
       <p>In March 2026 it finally came true. Yomal and I walked over to pick it up, and I drove it home. One of those moments I'll never forget.</p>
@@ -153,15 +166,15 @@ section{padding-block:clamp(4rem,9vw,7.5rem)}
 </section>
 
 <style>
-.road{background:var(--paper);padding-top:0}
-.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:2px solid var(--ink)}
+.road{background:var(--ink-2);padding-top:0}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:2px solid rgba(255,255,255,.85)}
 .steps li{position:relative;padding:1.6rem 1.2rem 0 0}
-.steps li:before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;background:var(--ink);border-radius:50%}
+.steps li:before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;background:#fff;border-radius:50%}
 .steps li.now:before{background:var(--red);box-shadow:0 0 0 5px rgba(217,30,42,.2)}
 .steps b{display:block;font-family:"Big Shoulders Display",sans-serif;font-weight:800;text-transform:uppercase;font-size:1.45rem;line-height:1;margin-bottom:.45rem}
 .steps li.now b{color:var(--red)}
 .steps span{font-size:.94rem;color:var(--mut);display:block;max-width:24ch}
-@media(max-width:900px){.steps{grid-template-columns:1fr;border-top:0;border-left:2px solid var(--ink);row-gap:1.6rem;margin-left:6px}.steps li{padding:0 0 0 1.5rem}.steps li:before{top:.3rem;left:-7px}}
+@media(max-width:900px){.steps{grid-template-columns:1fr;border-top:0;border-left:2px solid rgba(255,255,255,.85);row-gap:1.6rem;margin-left:6px}.steps li{padding:0 0 0 1.5rem}.steps li:before{top:.3rem;left:-7px}}
 </style>
 <section class="road" aria-label="How it happened">
   <div class="wrap">
@@ -176,37 +189,35 @@ section{padding-block:clamp(4rem,9vw,7.5rem)}
 </section>
 
 <style>
-.build{position:relative;overflow:hidden}
-.build .bg{position:absolute;right:-.06em;bottom:-.12em;font-size:clamp(10rem,30vw,26rem);line-height:.8;color:transparent;-webkit-text-stroke:1.5px rgba(245,241,236,.08);pointer-events:none;white-space:nowrap}
+.build{position:relative;overflow:hidden;border-top:6px solid var(--red)}
+.build .bg{position:absolute;right:-.06em;bottom:-.12em;font-size:clamp(10rem,30vw,26rem);line-height:.8;color:transparent;-webkit-text-stroke:1.5px rgba(224,32,43,.22);pointer-events:none;white-space:nowrap}
 .build .wrap{position:relative}
 .build-hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1rem 2rem;margin-bottom:clamp(2rem,4vw,3rem)}
-.build-hd p{margin:0;color:#BDB6B3;max-width:40ch}
+.build-hd p{margin:0;color:var(--soft);max-width:40ch}
 .build-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:clamp(1.6rem,4vw,3.5rem);align-items:start}
-.build figure{margin:0}
-.build figure img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:60% 60%}
-.build figcaption{font-size:.84rem;color:#8F8885;margin-top:.8rem}
+.build .pic img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:60% 60%}
 .sheet{list-style:none;margin:0;padding:0;border-top:2px solid var(--red)}
 .sheet li{display:grid;grid-template-columns:6rem minmax(0,1fr);gap:1rem;padding:.95rem 0;border-bottom:1px solid rgba(255,255,255,.12)}
-.sheet span{font-size:.84rem;color:#A39C99;padding-top:.15rem}
+.sheet span{font-size:.84rem;color:var(--mut);padding-top:.15rem}
 .sheet strong{font-weight:600}
 @media(max-width:900px){.build-grid{grid-template-columns:1fr}.build .bg{display:none}}
 @media(max-width:380px){.sheet li{grid-template-columns:1fr;gap:.1rem}}
 </style>
 <section class="dark build" id="car">
-  <span class="bg jp" aria-hidden="true">ハチロク</span>
+  <span class="bg jp" aria-hidden="true">愛車</span>
   <div class="wrap">
     <div class="build-hd">
       <div>
-        <p class="kick">The car</p>
+        <p class="kick">The car <span class="jp" lang="ja">愛車</span></p>
         <h2 class="t">Stock heart.<br>Sharp lines.</h2>
       </div>
       <p>No engine work, no big build. Just a GT86 that drives the way Toyota meant it to.</p>
     </div>
     <div class="build-grid">
-      <figure>
-        <img src="photos/front-2000.jpg" srcset="photos/front-1000.jpg 1000w, photos/front-2000.jpg 2000w" sizes="(max-width:900px) 92vw, 62vw" width="2000" height="1333" loading="lazy" decoding="async" alt="Front three quarter view of the red GT86 in golden evening light, showing the carbon front lip and side skirt">
-        <figcaption>Golden hour at the track. Photographed by SS96 MEDIA.</figcaption>
-      </figure>
+      <figure class="card">
+      <div class="pic"><img src="photos/front-2000.jpg" srcset="photos/front-1000.jpg 1000w, photos/front-2000.jpg 2000w" sizes="(max-width:900px) 92vw, 62vw" width="2000" height="1333" loading="lazy" decoding="async" alt="Front three quarter view of the red GT86 in golden evening light, showing the carbon front lip and side skirt"></div>
+      <figcaption class="plate"><b>Golden hour at the track</b><span>Shot by SS96 MEDIA</span></figcaption>
+    </figure>
       <ul class="sheet">
         <li><span>Model</span><strong>2012 Toyota GT86</strong></li>
         <li><span>Engine</span><strong>Factory 2.0 litre flat four</strong></li>
@@ -221,38 +232,37 @@ section{padding-block:clamp(4rem,9vw,7.5rem)}
 </section>
 
 <style>
-.band{position:relative;padding:0;background:var(--ink);color:#fff}
-.band img{width:100%;height:min(82svh,800px);object-fit:cover;object-position:50% 58%}
-.band .cap{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(0deg,rgba(20,16,18,.8),rgba(20,16,18,0));padding-block:5rem 2rem}
-.band .cap .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1rem 2rem}
-.band q{font-family:"Big Shoulders Display",sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(2.2rem,5.5vw,4.4rem);line-height:.9;quotes:none;max-width:14ch}
-.band small{font-size:.84rem;color:#D4CDCA}
-@media(max-width:640px),(max-aspect-ratio:1/1){.band img{height:auto;aspect-ratio:4/3;object-position:62% 62%}.band .cap{position:static;background:var(--ink);padding-block:1.4rem 1.8rem}}
+.band{background:var(--red-deep);color:#fff}
+.band h2{font-size:clamp(3rem,8vw,6.5rem);margin-bottom:clamp(1.2rem,2.5vw,2rem)}
+.band h2 b{color:var(--ink);font-weight:inherit}
+.band .pic img{width:100%;aspect-ratio:2/1;object-fit:cover;object-position:50% 55%}
+@media(max-width:760px){.band .pic img{aspect-ratio:4/3;object-position:62% 60%}}
 </style>
-<section class="band" aria-label="Photo">
-  <img src="photos/rear-2000.jpg" srcset="photos/rear-1000.jpg 1000w, photos/rear-2000.jpg 2000w" sizes="100vw" width="2000" height="1333" loading="lazy" decoding="async" alt="Rear three quarter view of the GT86 under a clear blue sky, with its tall black GT wing and SHIH4N plate">
-  <div class="cap"><div class="wrap">
-    <q>Made to be driven.</q>
-    <small>Pit lane, photographed by SS96 MEDIA.</small>
-  </div></div>
+<section class="band" aria-label="Made to be driven">
+  <div class="wrap">
+    <h2 class="t">Made to be driven<b>.</b></h2>
+    <figure class="card">
+      <div class="pic"><img src="photos/rear-2000.jpg" srcset="photos/rear-1000.jpg 1000w, photos/rear-2000.jpg 2000w" sizes="(max-width:1300px) 94vw, 1240px" width="2000" height="1333" loading="lazy" decoding="async" alt="Rear three quarter view of the GT86 under a clear blue sky, with its tall black GT wing and SHIH4N plate"></div>
+      <figcaption class="plate"><b>Pit lane</b><span>Shot by SS96 MEDIA</span></figcaption>
+    </figure>
+  </div>
 </section>
 
 <style>
+#crew{background:var(--ink)}
 .crew{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(2rem,6vw,5rem);align-items:center}
-.crew figure{margin:0}
-.crew figure img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:35% 65%}
-.crew figcaption{font-size:.84rem;color:var(--mut);margin-top:.8rem}
+.crew .pic img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:35% 65%}
 .crew h2{margin-bottom:1.3rem}
-.crew p{color:#3D3735}
-.dream{margin-top:1.8rem;padding:1.3rem 1.4rem;border-left:6px solid var(--red);background:#fff}
+.crew p{color:var(--soft)}
+.dream{margin-top:1.8rem;padding:1.3rem 1.4rem;border-left:6px solid var(--red);background:var(--ink-2)}
 .dream b{display:block;font-family:"Big Shoulders Display",sans-serif;font-weight:800;text-transform:uppercase;font-size:1.5rem;line-height:1;margin-bottom:.4rem}
 .dream p{margin:0}
-@media(max-width:860px){.crew{grid-template-columns:1fr}.crew figure{order:2}}
+@media(max-width:860px){.crew{grid-template-columns:1fr}.crew .card{order:2}}
 </style>
 <section id="crew">
   <div class="wrap crew">
     <div>
-      <p class="kick">The crew</p>
+      <p class="kick">The crew <span class="jp" lang="ja">仲間</span></p>
       <h2 class="t">Good cars. Better people.</h2>
       <p>These days the 86 spends its weekends at Hampton Downs with the Track Monkeys crew. Pit lanes, show lines, and a lot of talking about what's next for everyone's car.</p>
       <p>When I'm not driving, I'm usually behind the camera shooting everyone else's cars as SS96 MEDIA.</p>
@@ -261,9 +271,9 @@ section{padding-block:clamp(4rem,9vw,7.5rem)}
         <p>No big plans, just more of this. More drives, a few track days for the fun of it, and hopefully a few more cars in the collection one day.</p>
       </div>
     </div>
-    <figure>
-      <img src="photos/crew-2000.jpg" srcset="photos/crew-1000.jpg 1000w, photos/crew-2000.jpg 2000w" sizes="(max-width:860px) 92vw, 52vw" width="2000" height="1333" loading="lazy" decoding="async" alt="The red GT86 parked beside a red Mitsubishi Evo X with Track Monkeys banners, under a cloudy sky">
-      <figcaption>Red on red, next to the crew's Evo. Photographed by SS96 MEDIA.</figcaption>
+    <figure class="card">
+      <div class="pic"><img src="photos/crew-2000.jpg" srcset="photos/crew-1000.jpg 1000w, photos/crew-2000.jpg 2000w" sizes="(max-width:860px) 92vw, 52vw" width="2000" height="1333" loading="lazy" decoding="async" alt="The red GT86 parked beside a red Mitsubishi Evo X with Track Monkeys banners, under a cloudy sky"></div>
+      <figcaption class="plate"><b>Red on red. The crew's Evo</b><span>Shot by SS96 MEDIA</span></figcaption>
     </figure>
   </div>
 </section>
@@ -305,7 +315,7 @@ section{padding-block:clamp(4rem,9vw,7.5rem)}
 </main>
 
 <style>
-footer{background:var(--ink);color:#8F8885;padding-block:1.6rem 2rem;font-size:.88rem}
+footer{background:var(--ink);color:var(--mut);border-top:1px solid var(--line);padding-block:1.6rem 2rem;font-size:.88rem}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem 2rem}
 footer a{color:#fff;text-underline-offset:3px;text-decoration-color:var(--red)}
 </style>
