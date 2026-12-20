@@ -132,11 +132,11 @@ figcaption.cap{font-style:italic;font-size:.92rem;color:var(--ink-2);margin-top:
 .quote p::before{content:"\201C";color:var(--red);margin-right:.04em}
 .quote p::after{content:"\201D";color:var(--red)}
 .quote cite{display:block;margin-top:1rem;font-style:normal;font-family:Anton,sans-serif;text-transform:uppercase;letter-spacing:.18em;font-size:.72rem;color:var(--ink-2)}
-.day-ph{aspect-ratio:21/9;border:2px solid var(--ink)}
+.day-ph{aspect-ratio:3/2;border:2px solid var(--ink)}
 .shout{margin-top:clamp(1.5rem,3vw,2.2rem);display:flex;gap:1.2rem;align-items:center;background:var(--ink);color:var(--paper);padding:clamp(1.1rem,2.6vw,1.6rem) clamp(1.2rem,3vw,2rem);box-shadow:8px 8px 0 var(--red);max-width:640px}
 .shout p{margin:0;color:rgba(239,233,220,.9)}
 .shout b{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.06em;font-size:1.25rem;color:var(--paper);display:block;margin-bottom:.15rem}
-@media(max-width:860px){.day-ph{aspect-ratio:4/3}.shout{box-shadow:6px 6px 0 var(--red);margin-right:6px}}
+@media(max-width:860px){.shout{box-shadow:6px 6px 0 var(--red);margin-right:6px}}
 
 /* spec card */
 .spec-wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(1.5rem,4vw,3.5rem);align-items:start}
@@ -175,12 +175,12 @@ figcaption.cap{font-style:italic;font-size:.92rem;color:var(--ink-2);margin-top:
 .gallery{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(.8rem,2vw,1.4rem)}
 .gallery figure{margin:0}
 .gallery .ph{border:2px solid var(--ink)}
-.g1{grid-column:span 4}.g1 .ph{aspect-ratio:3/2}
-.g2{grid-column:span 2}.g2 .ph{aspect-ratio:auto;height:100%;min-height:240px}
+.g1{grid-column:span 3}.g1 .ph{aspect-ratio:3/2}
+.g2{grid-column:span 3}.g2 .ph{aspect-ratio:3/2}
 .g3{grid-column:span 6}.g3 .ph{aspect-ratio:16/9}
 .gallery-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem 2rem;margin-top:1.6rem;padding-top:1.2rem;border-top:1px solid var(--rule)}
 .gallery-foot p{margin:0;font-style:italic;color:var(--ink-2)}
-@media(max-width:760px){.g1,.g2,.g3{grid-column:1/-1}.g2 .ph{aspect-ratio:4/5;height:auto;min-height:0}.g3 .ph{aspect-ratio:3/2}}
+@media(max-width:760px){.g1,.g2,.g3{grid-column:1/-1}.g3 .ph{aspect-ratio:3/2}}
 
 /* finale */
 .finale{background:var(--ink-3);color:var(--paper);padding-top:clamp(3rem,6vw,5rem)}
@@ -299,7 +299,7 @@ figcaption.cap{font-style:italic;font-size:.92rem;color:var(--ink-2);margin-top:
             <figure class="print"><div class="ph" data-ph="Ractis 3&#10;ractis-3.jpg"><img src="photos/ractis-3.jpg" onerror="this.parentNode.classList.add('empty')" width="750" height="1000" loading="lazy" style="object-position:50% 62%" alt="The 86 and the Ractis side by side in a lit garage at night"></div><span>Old girl, new girl</span></figure>
           </div>
         </div>
-        <figure class="ph rv" data-ph="Photo 03&#10;Clean side profile&#10;photos/03-profile.jpg">
+        <figure class="ph rv" style="aspect-ratio:3/2" data-ph="Photo 03&#10;Clean side profile&#10;photos/03-profile.jpg">
           <img src="photos/03-profile.jpg" onerror="this.parentNode.classList.add('empty')" width="2400" height="1800" loading="lazy" decoding="async" alt="A clean side profile of my red 86 in front of green trees">
         </figure>
       </div>
@@ -414,7 +414,7 @@ figcaption.cap{font-style:italic;font-size:.92rem;color:var(--ink-2);margin-top:
       <h2 class="an rv">One afternoon. One grade.</h2>
       <div class="gallery">
         <figure class="g1 rv"><div class="ph" data-ph="Photo 10&#10;Low front by the water&#10;photos/10-front-low.jpg"><img src="photos/10-front-low.jpg" onerror="this.parentNode.classList.add('empty')" width="2400" height="1600" loading="lazy" decoding="async" alt="A low angle of the front of my 86 beside the water, with the lip and wheels in view"></div></figure>
-        <figure class="g2 rv"><div class="ph" data-ph="Photo 12&#10;Rear quarter, wing and sticker&#10;photos/12-rear-quarter.jpg"><img src="photos/12-rear-quarter.jpg" onerror="this.parentNode.classList.add('empty')" width="2400" height="1600" loading="lazy" decoding="async" style="object-position:68% 50%" alt="The rear quarter of my 86 by the water, wing and 30 sticker in view"></div></figure>
+        <figure class="g2 rv"><div class="ph" data-ph="Photo 12&#10;Rear quarter, wing and sticker&#10;photos/12-rear-quarter.jpg"><img src="photos/12-rear-quarter.jpg" onerror="this.parentNode.classList.add('empty')" width="2400" height="1600" loading="lazy" decoding="async" alt="The rear quarter of my 86 by the water, wing and 30 sticker in view"></div></figure>
         <figure class="g3 rv"><div class="ph" data-ph="Photo 09&#10;Low rear by the water&#10;photos/09-rear-low.jpg"><img src="photos/09-rear-low.jpg" onerror="this.parentNode.classList.add('empty')" width="2400" height="1600" loading="lazy" decoding="async" style="object-position:50% 42%" alt="The rear quarter of my 86 beside the water, wing up high"></div></figure>
       </div>
       <div class="gallery-foot">
