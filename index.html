@@ -13,10 +13,19 @@
 <meta property="og:title" content="SHIH4N. My Toyota 86.">
 <meta property="og:description" content="My first sports coupe, years in the making.">
 <meta property="og:image" content="https://shih4n.ss96.co.nz/photos/og-image.jpg">
+<meta property="og:image:secure_url" content="https://shih4n.ss96.co.nz/photos/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SHIH4N. A red Toyota 86 with a rear wing, beside the words My Toyota 86, years in the making.">
 <meta property="og:locale" content="en_NZ">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SHIH4N. My Toyota 86.">
+<meta name="twitter:description" content="My first sports coupe, years in the making.">
+<meta name="twitter:image" content="https://shih4n.ss96.co.nz/photos/og-image.jpg">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
@@ -86,8 +95,8 @@ figcaption.cap{font-style:italic;font-size:.92rem;color:var(--ink-2);margin-top:
 .standfirst{font-size:clamp(1.15rem,1rem + .7vw,1.45rem);line-height:1.5;font-weight:500;margin:0;max-width:34ch}
 .cover-foot p.sub{color:var(--ink-2);margin:0}
 .split .standfirst,.spotted-copy .standfirst{margin-bottom:1.1rem}
-@media(max-width:520px){.prints{flex-wrap:nowrap;gap:.6rem}.print{width:calc((100% - 1.2rem)/3);padding:5px 5px 0}.print span{font-size:.5rem;letter-spacing:.06em}}
-@media(max-width:760px){.cover-ph{aspect-ratio:4/5}.cover-foot{grid-template-columns:1fr}.cover-grid{grid-template-columns:1fr}.tate{writing-mode:horizontal-tb;flex-direction:row;align-items:baseline;font-size:2rem;order:-1}}
+@media(max-width:520px){.print{padding:5px 5px 0}.print span{font-size:.52rem;letter-spacing:.06em}}
+@media(max-width:760px){.cover-ph{aspect-ratio:3/2}.cover-foot{grid-template-columns:1fr}.cover-grid{grid-template-columns:1fr}.tate{writing-mode:horizontal-tb;flex-direction:row;align-items:baseline;font-size:2rem;order:-1}}
 
 /* chapters */
 .ch{padding-block:clamp(3.5rem,8vw,7rem)}
@@ -110,8 +119,8 @@ figcaption.cap{font-style:italic;font-size:.92rem;color:var(--ink-2);margin-top:
 }
 
 /* archive prints */
-.prints{display:flex;gap:clamp(.8rem,2vw,1.2rem);margin:1.6rem 0 .3rem;flex-wrap:wrap}
-.print{margin:0;background:var(--card);padding:8px 8px 0;box-shadow:0 1px 0 rgba(20,40,29,.1),0 6px 14px -8px rgba(20,40,29,.45);width:clamp(118px,15vw,150px)}
+.prints{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.7rem,2vw,1.2rem);margin:1.6rem 0 .3rem;max-width:480px}
+.print{margin:0;background:var(--card);padding:8px 8px 0;box-shadow:0 1px 0 rgba(20,40,29,.1),0 6px 14px -8px rgba(20,40,29,.45);min-width:0}
 .print:nth-child(1){transform:rotate(-3deg)}.print:nth-child(2){transform:rotate(2deg) translateY(6px)}.print:nth-child(3){transform:rotate(-1deg)}
 .print .ph{aspect-ratio:1}
 .print .ph.empty::before{font-size:.6rem;inset:6px;letter-spacing:.08em}
@@ -159,6 +168,7 @@ figcaption.cap{font-style:italic;font-size:.92rem;color:var(--ink-2);margin-top:
 .btn:hover{background:var(--red);border-color:var(--red)}
 .btn.ghost{background:transparent;color:var(--ink)}
 .btn.ghost:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+@media(max-width:760px){.btn{width:100%;justify-content:center}.gallery-foot{flex-direction:column;align-items:stretch}}
 @media(max-width:860px){.spotted{grid-template-columns:1fr}.spotted .ph{border-right:0;border-bottom:2px solid var(--ink);aspect-ratio:3/2;min-height:0}}
 
 /* gallery */
@@ -190,6 +200,7 @@ figcaption.cap{font-style:italic;font-size:.92rem;color:var(--ink-2);margin-top:
 .colo a{text-decoration:none}.colo a:hover{color:var(--paper)}
 .colo nav{display:flex;gap:1.4rem;flex-wrap:wrap}
 @media(max-width:860px){.sign{grid-template-columns:1fr}.finale-ph{aspect-ratio:4/3}}
+@media(max-width:760px){.ad{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;column-gap:1rem;padding:1.3rem}.ad > div{display:contents}.ad .seal.lg{width:58px;height:58px;font-size:1.2rem;border-radius:7px;box-shadow:inset 0 0 0 3px var(--red),inset 0 0 0 4.5px rgba(239,233,220,.75)}.ad .lbl{margin:0}.ad h3,.ad p,.ad .btn{grid-column:1/-1}.ad h3{margin-top:1.1rem!important;margin-bottom:.6rem!important}.ad p{margin-bottom:.75rem}.ad .btn{margin-top:.5rem}}
 
 /* a11y + motion */
 :focus-visible{outline:3px solid var(--red);outline-offset:3px}
@@ -237,7 +248,6 @@ figcaption.cap{font-style:italic;font-size:.92rem;color:var(--ink-2);margin-top:
     <div class="cover-meta rv" aria-hidden="true">
       <span><b>No. 01</b> &nbsp;Toyota 86</span>
       <span>Hamilton, Aotearoa</span>
-      <span>Photography by SS96 MEDIA</span>
     </div>
     <figure class="ph cover-ph rv" data-ph="Photo 01&#10;Cover&#10;photos/01-cover.jpg">
       <img src="photos/01-cover.jpg" onerror="this.parentNode.classList.add('empty')" width="2400" height="1600" fetchpriority="high" decoding="async" style="object-position:55% 50%" alt="The rear three quarter of my red Toyota 86, showing the rear wing and the SHIH4N plate">
@@ -285,7 +295,7 @@ figcaption.cap{font-style:italic;font-size:.92rem;color:var(--ink-2);margin-top:
           <p>None of it was quick. That's exactly why it means so much.</p>
           <div class="prints" aria-label="From the archive: my old Toyota Ractis">
             <figure class="print"><div class="ph" data-ph="Ractis 1&#10;ractis-1.jpg"><img src="photos/ractis-1.jpg" onerror="this.parentNode.classList.add('empty')" width="750" height="1000" loading="lazy" style="object-position:50% 65%" alt="My old silver blue Toyota Ractis parked on a suburban street"></div><span>The old girl</span></figure>
-            <figure class="print"><div class="ph" data-ph="Ractis 2&#10;ractis-2.jpg"><img src="photos/ractis-2.jpg" onerror="this.parentNode.classList.add('empty')" width="800" height="1000" loading="lazy" style="object-position:50% 70%" alt="My old Toyota Ractis wearing the SHIH4N plate"></div><span>Wearing SHIH4N first</span></figure>
+            <figure class="print"><div class="ph" data-ph="Ractis 2&#10;ractis-2.jpg"><img src="photos/ractis-2.jpg" onerror="this.parentNode.classList.add('empty')" width="800" height="1000" loading="lazy" style="object-position:50% 70%" alt="My old Toyota Ractis wearing the SHIH4N plate"></div><span>The first SHIH4N</span></figure>
             <figure class="print"><div class="ph" data-ph="Ractis 3&#10;ractis-3.jpg"><img src="photos/ractis-3.jpg" onerror="this.parentNode.classList.add('empty')" width="750" height="1000" loading="lazy" style="object-position:50% 62%" alt="The 86 and the Ractis side by side in a lit garage at night"></div><span>Old girl, new girl</span></figure>
           </div>
         </div>
@@ -388,7 +398,6 @@ figcaption.cap{font-style:italic;font-size:.92rem;color:var(--ink-2);margin-top:
           <p>Saw a red 86 with a familiar plate? You're not the first. Send it in. I genuinely love these.</p>
           <div class="btns">
             <a class="btn" href="https://www.instagram.com/ss96media/" target="_blank" rel="noopener">DM on Instagram</a>
-            <a class="btn ghost" href="mailto:hello@ss96.co.nz?subject=Spotted%20SHIH4N">Email it</a>
           </div>
         </div>
       </div>
